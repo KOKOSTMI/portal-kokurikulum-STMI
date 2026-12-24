@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101d36">
+  <title>Portal Kokurikulum SMKTMI</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="crest" aria-label="Logo sekolah">SMK<br><span>TMI</span></div>
+        <div><strong>SMKTMI</strong><small>PORTAL KOKURIKULUM</small></div>
+      </div>
+      <div class="school-year">
+        <span class="eyebrow">SESI PENGURUSAN</span>
+        <select id="yearSelect" aria-label="Pilih tahun">
+          <option value="2027">Tahun 2027</option>
+          <option value="2026">Arkib 2026</option>
+        </select>
+      </div>
+      <nav class="nav" aria-label="Navigasi utama">
+        <button class="nav-link active" data-page="dashboard"><span class="nav-icon">⌂</span> Dashboard</button>
+        <div class="nav-label">PENGURUSAN KOKURIKULUM</div>
+        <button class="nav-link" data-page="organisasi"><span class="nav-icon">▦</span> Jawatankuasa</button>
+        <button class="nav-link" data-page="takwim"><span class="nav-icon">▣</span> Takwim Kokurikulum</button>
+        <button class="nav-link" data-page="kelab"><span class="nav-icon">◈</span> Kelab & Persatuan</button>
+        <button class="nav-link" data-page="sukan"><span class="nav-icon">◉</span> Sukan & Permainan</button>
+        <button class="nav-link" data-page="uniform"><span class="nav-icon">◇</span> Unit Beruniform</button>
+        <button class="nav-link" data-page="rumah"><span class="nav-icon">◆</span> Rumah Sukan</button>
+        <div class="nav-label">REKOD & DOKUMENTASI</div>
+        <button class="nav-link" data-page="pajsk"><span class="nav-icon">▤</span> PAJSK</button>
+        <button class="nav-link" data-page="opr"><span class="nav-icon">▧</span> OPR</button>
+        <button class="nav-link" data-page="galeri"><span class="nav-icon">▧</span> Galeri</button>
+        <button class="nav-link" data-page="dokumen"><span class="nav-icon">▱</span> Dokumen</button>
+        <div class="nav-label">PENTADBIRAN</div>
+        <button class="nav-link" data-page="pengumuman"><span class="nav-icon">◌</span> Pengumuman</button>
+        <button class="nav-link" data-page="direktori"><span class="nav-icon">♙</span> Direktori Guru</button>
+        <button class="nav-link" data-page="admin"><span class="nav-icon">⚙</span> Pengurusan Sistem</button>
+      </nav>
+      <div class="sidebar-footer">
+        <span class="status-dot"></span> Portal Kokurikulum SMKTMI
+        <small>Antaramuka versi 1.0</small>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn mobile-menu" id="menuToggle" aria-label="Buka menu">☰</button>
+        <div class="breadcrumb">SMKTMI <span>/</span> <strong id="crumb">Dashboard</strong></div>
+        <div class="top-actions">
+          <span class="year-pill" id="topYear">SESI 2027</span>
+          <button class="user-chip" id="loginInfo" title="Log masuk akan disambungkan kemudian"><span class="avatar">G</span><span>Portal Awam</span></button>
+        </div>
+      </header>
+
+      <section class="content">
+        <section class="page active" id="page-dashboard">
+          <div class="welcome">
+            <div>
+              <span class="eyebrow gold">SISTEM PENGURUSAN DIGITAL</span>
+              <h1>Portal Kokurikulum<br><em>SMK Tunku Mahmood Iskandar</em></h1>
+              <p>Pengurusan, pemantauan dan dokumentasi aktiviti kokurikulum dalam satu platform.</p>
+              <button class="primary-btn" data-goto="takwim">Lihat takwim <span>→</span></button>
+            </div>
+            <div class="welcome-mark"><div class="mark-ring">SMK<br><b>TMI</b><small>JOHOR</small></div></div>
+          </div>
+
+          <div class="section-heading"><div><span class="eyebrow">RINGKASAN</span><h2>Menu utama</h2></div><span class="muted" id="dashboardYear">Tahun 2027</span></div>
+          <div class="quick-grid">
+            <button class="quick-card" data-goto="kelab"><span class="quick-icon">◈</span><b>Kelab & Persatuan</b><small>Keahlian, organisasi dan aktiviti</small><span class="card-arrow">↗</span></button>
+            <button class="quick-card" data-goto="sukan"><span class="quick-icon">◉</span><b>Sukan & Permainan</b><small>Pengurusan pasukan dan penyertaan</small><span class="card-arrow">↗</span></button>
+            <button class="quick-card" data-goto="uniform"><span class="quick-icon">◇</span><b>Unit Beruniform</b><small>Keahlian, latihan dan pencapaian</small><span class="card-arrow">↗</span></button>
+            <button class="quick-card" data-goto="rumah"><span class="quick-icon">◆</span><b>Rumah Sukan</b><small>Pengurusan rumah sukan</small><span class="card-arrow">↗</span></button>
+            <button class="quick-card" data-goto="pajsk"><span class="quick-icon">▤</span><b>PAJSK</b><small>Panduan, semakan dan analisis</small><span class="card-arrow">↗</span></button>
+            <button class="quick-card" data-goto="opr"><span class="quick-icon">▧</span><b>OPR</b><small>Laporan satu halaman aktiviti</small><span class="card-arrow">↗</span></button>
+          </div>
+
+          <div class="dashboard-columns">
+            <section class="panel">
+              <div class="panel-heading"><div><span class="eyebrow">MAKLUMAN SEKOLAH</span><h2>Pengumuman terkini</h2></div><button class="text-btn" data-goto="pengumuman">Lihat semua →</button></div>
+              <article class="announcement"><span class="tag tag-gold">MAKLUMAN</span><h3>Selamat datang ke Portal Kokurikulum SMKTMI</h3><p>Portal ini menjadi pusat rujukan pengurusan dan dokumentasi kokurikulum sekolah.</p><small>Pengumuman contoh · Sila kemas kini melalui sistem pengurusan.</small></article>
+              <article class="announcement compact"><span class="tag">PERINGATAN</span><h3>Semak takwim dan hebahan semasa</h3><p>Guru diminta merujuk maklumat rasmi yang diterbitkan oleh pihak sekolah.</p></article>
+            </section>
+            <section class="panel">
+              <div class="panel-heading"><div><span class="eyebrow">KALENDAR</span><h2>Aktiviti akan datang</h2></div><button class="text-btn" data-goto="takwim">Takwim →</button></div>
+              <div class="empty-state"><div class="empty-icon">▣</div><b>Belum ada aktiviti dipaparkan</b><p>Aktiviti yang telah disahkan akan dipaparkan di ruangan ini.</p></div>
+            </section>
+          </div>
+          <footer class="footer">© 2027 SMK Tunku Mahmood Iskandar · Portal Kokurikulum</footer>
+        </section>
+
+        <section class="page" id="page-generic">
+          <div class="page-title"><span class="eyebrow gold">PORTAL KOKURIKULUM SMKTMI</span><h1 id="pageTitle">Modul</h1><p id="pageDesc">Pengurusan maklumat kokurikulum.</p></div>
+          <div class="panel module-panel">
+            <div class="panel-heading"><div><span class="eyebrow">PILIHAN MODUL</span><h2 id="moduleHeading">Maklumat</h2></div><span class="year-pill" id="moduleYear">2027</span></div>
+            <div id="moduleBody"></div>
+          </div>
+          <footer class="footer">© 2027 SMK Tunku Mahmood Iskandar · Portal Kokurikulum</footer>
+        </section>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
