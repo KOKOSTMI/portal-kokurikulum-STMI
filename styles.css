@@ -42,3 +42,47 @@
         display: none;
     }
 }
+/* KEMASAN PAPARAN UTAMA */
+.welcome {
+  min-height: 220px;
+  padding: 30px 36px;
+  gap: 28px;
+}
+
+.welcome-copy {
+  flex: 1;
+  min-width: 0;
+  position: relative;
+  z-index: 2;
+}
+
+.welcome-photo {
+  flex: 0 0 240px;
+  width: 240px;
+  height: 165px;
+  margin: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  z-index: 2;
+}
+
+.welcome-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@media(max-width:760px) {
+  .welcome {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .welcome-photo {
+    width: 100%;
+    height: 150px;
+    flex: none;
+  }
+}
